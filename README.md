@@ -8,7 +8,7 @@ Wabot is a WhatsApp Business Platform tool by Pinetech IT Solutions. It is an in
 
 | Area | Tools |
 | --- | --- |
-| Account and setup | `get_account`, `list_channels`, `get_setup_status`, `get_plan_status`, `connect_whatsapp_number`, `get_billing_link`, `list_workspaces`, `select_workspace` |
+| Account | `get_account`, `list_channels`, `get_setup_status`, `get_plan_status`, `connect_whatsapp_number`, `get_billing_link`, `list_workspaces`, `select_workspace` |
 | Templates | `list_templates`, `get_template`, `create_template`, `get_template_status`, `update_template` |
 | Contacts | `find_contact`, `create_contact`, `search_contacts`, `import_contacts`, `list_tags`, `tag_contacts` |
 | Messaging | `send_template_message`, `send_session_message` |
@@ -26,7 +26,7 @@ Read-only tools run without a confirmation. Tools that send messages or change d
 
 | Skill | Use it for |
 | --- | --- |
-| `get-started` | Checking what is set up, connecting a WhatsApp number, choosing a workspace, plan and billing questions |
+| `wabot-account` | Checking what is set up, connecting a WhatsApp number, choosing a workspace, plan and billing questions |
 | `whatsapp-outreach` | Sending a template or a reply to a customer, with the 24-hour window handled |
 | `whatsapp-templates` | Writing templates that pass Meta's review, variables, approval and rejections |
 | `whatsapp-contacts` | Finding, adding, importing and tagging contacts |
@@ -59,16 +59,16 @@ The first time Claude uses a Wabot tool, a Wabot sign-in page opens on `api.wabo
 ## Example prompts
 
 - "What is set up on my Wabot account, and what should I do next?"
-- "Find the contact with phone 919876543210 and send them the approved template `order_shipped` with the tracking link https://example.com/track/123."
+- "Find the contact with phone 919876543210 and send them the approved template `order_shipped` with their tracking number."
 - "List recent WhatsApp chats and tell me which customers are waiting for a reply."
 - "Create a utility template called `appointment_reminder` that reminds the customer of their appointment time and location, then check whether Meta approved it."
 - "Import these contacts and tag them `expo-leads`."
 - "Build a short lead form in WhatsApp that asks for name, city and budget."
 - "When someone sends the word PRICE, reply with my `price_list` template."
 
-## More Wabot plugins
+## Works with the other Wabot plugins
 
-Focused plugins for one job each live at [PinetechITSolutions/wabot-claude-plugins](https://github.com/PinetechITSolutions/wabot-claude-plugins): WhatsApp Inbox by Wabot, WhatsApp Campaigns by Wabot and WhatsApp AI Agent by Wabot. They use the same connector, so adding them alongside this plugin gives Claude one set of Wabot tools.
+There are three smaller Wabot plugins for one job each: WhatsApp Inbox by Wabot, WhatsApp Campaigns by Wabot and WhatsApp AI Agent by Wabot. All Wabot plugins use the same connector, so adding more than one gives Claude one set of Wabot tools, not several copies.
 
 ## Data handling and privacy
 

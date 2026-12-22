@@ -1,9 +1,9 @@
 ---
-name: get-started
+name: wabot-account
 description: "Get a Wabot account ready for WhatsApp Business work in Claude: check what is set up, connect a WhatsApp number, pick the right workspace and find the next step. Use when the user is new to Wabot, asks how to start or connect WhatsApp, asks about their plan, trial or limits, or when a tool answers that setup is required."
 ---
 
-# Get started with Wabot
+# Your Wabot account
 
 ## 1. See where the account stands
 
