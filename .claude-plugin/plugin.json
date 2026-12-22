@@ -23,7 +23,7 @@
     "sales",
     "mcp"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.wabot.shop/integrations/claude",
   "supportUrl": "https://wabot.shop/contact/",
   "privacyPolicyUrl": "https://wabot.shop/privacy-policy-2/",
