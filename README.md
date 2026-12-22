@@ -35,6 +35,19 @@ Read-only tools run without a confirmation. Tools that send messages or change d
 | `whatsapp-automations` | Keyword replies and multi-step workflows |
 | `agency-clients` | Client accounts for agencies: add a client, connect link, reports across clients |
 
+## What the Wabot connector can do in your name
+
+This plugin uses the Wabot connector, and the connector gives Claude every Wabot tool, not only the ones this plugin's skills use. In plain words, with your confirmation Claude can:
+
+- **Send**: send WhatsApp template messages, free-text replies and WhatsApp Flow forms to your customers, and launch or schedule campaigns that send a template to many contacts. Sent messages cannot be unsent, and Meta may charge your account for them.
+- **Publish**: create and update message templates, which are submitted to Meta for review, and create and publish WhatsApp Flows.
+- **Create and change**: create, import and tag contacts; create campaign drafts; create, change and switch on or off workflows that reply to customers automatically; create and change AI agents, switch AI replies on or off for a number, and add knowledge the AI answers from.
+- **Delete**: remove AI knowledge entries, and delete a draft WhatsApp Flow or deprecate a published one. It cannot delete contacts, conversations, templates or your account.
+- **Change access**: for agency logins, add a client account and create a connect link that lets a client connect their own WhatsApp number; switch the session between the workspaces your login may use. It cannot add team members, change sign-in details or change permissions.
+- **Pay**: nothing. Claude cannot make payments, add wallet credit or change your plan. It can only give you a link to the Wabot billing page.
+
+Reading tools (contacts, conversations, templates, campaign results, team reports) run without a confirmation. Tools that send messages or change your Wabot data ask for your confirmation in Claude first.
+
 ## Add it to Claude
 
 Open the Claude directory, find "WhatsApp Business by Wabot", add it, and sign in to Wabot when Claude asks. It works in claude.ai, Claude Desktop, Cowork and Claude Code. The full guide is in the [Wabot documentation](https://docs.wabot.shop/integrations/claude).
