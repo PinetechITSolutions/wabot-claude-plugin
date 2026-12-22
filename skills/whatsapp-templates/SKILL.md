@@ -36,7 +36,7 @@ Example:
   "header_text": "Happy Diwali",
   "body": "Dear {{1}}, wishing you and your family a Diwali full of light and joy.",
   "body_examples": ["Priya"],
-  "footer": "With warm wishes from Selling Page"
+  "footer": "With warm wishes from Kerala Trails"
 }
 ```
 

@@ -10,7 +10,7 @@ Use the Wabot MCP tools. Never guess a phone number, template name or WhatsApp n
 ## Before the first send in a conversation
 
 1. Call `get_account` and note the enabled `whatsappPhoneId` values. If there are several, call `list_channels` and ask the user which number to send from, unless they already said.
-2. Resolve the recipient with `find_contact` by phone (digits with country code, no plus sign, for example `919400294110`). If there is no contact and the user gave a name and number, call `create_contact`.
+2. Resolve the recipient with `find_contact` by phone (digits with country code, no plus sign, for example `919876543210`). If there is no contact and the user gave a name and number, call `create_contact`.
 
 ## Choose the message type
 
