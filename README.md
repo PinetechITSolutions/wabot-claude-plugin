@@ -35,26 +35,13 @@ Read-only tools run without a confirmation. Tools that send messages or change d
 | `whatsapp-automations` | Keyword replies and multi-step workflows |
 | `agency-clients` | Client accounts for agencies: add a client, connect link, reports across clients |
 
-## Install
+## Add it to Claude
 
-**From the Claude directory (claude.ai, Claude Desktop, Cowork, Claude Code).** Open the directory, find "WhatsApp Business by Wabot", add it, and sign in with your Wabot email and password when Claude asks.
-
-**In Claude Code from this repository.**
-
-```
-claude plugin marketplace add PinetechITSolutions/wabot-claude-plugin
-claude plugin install wabot@pinetech-wabot
-```
-
-Then run `/mcp` in a Claude Code session and sign in to Wabot when prompted.
-
-**Without a marketplace.** Clone this repository and start Claude Code with `claude --plugin-dir ./wabot-claude-plugin`.
+Open the Claude directory, find "WhatsApp Business by Wabot", add it, and sign in to Wabot when Claude asks. It works in claude.ai, Claude Desktop, Cowork and Claude Code. The full guide is in the [Wabot documentation](https://docs.wabot.shop/integrations/claude).
 
 ## Sign in
 
-The first time Claude uses a Wabot tool it opens a Wabot sign-in page on `api.wabot.shop`. Enter the email and password you use at `app.wabot.shop`, pick the workspace Claude may use if you have more than one, and approve. Claude receives a token for that workspace only; your password is never shared with Claude or Anthropic. You can disconnect at any time from the connector settings in Claude.
-
-Cursor, Codex and other MCP clients can also connect with the Client ID and Client Secret from Wabot under Account, Developer, Client Settings. See the [documentation](https://docs.wabot.shop/integrations/claude).
+The first time Claude uses a Wabot tool, a Wabot sign-in page opens on `api.wabot.shop`. Sign in with your Wabot account, pick the workspace Claude may use, and approve. Claude gets access to that workspace only, and your Wabot login details are never shared with Claude or Anthropic. You can disconnect at any time in Claude.
 
 ## Example prompts
 
@@ -68,19 +55,19 @@ Cursor, Codex and other MCP clients can also connect with the Client ID and Clie
 
 ## More Wabot plugins
 
-Focused plugins for one job each live at [PinetechITSolutions/wabot-claude-plugins](https://github.com/PinetechITSolutions/wabot-claude-plugins): WhatsApp Inbox by Wabot, WhatsApp Campaigns by Wabot and WhatsApp AI Agent by Wabot. They use the same connector, so installing them alongside this plugin gives Claude one set of Wabot tools.
+Focused plugins for one job each live at [PinetechITSolutions/wabot-claude-plugins](https://github.com/PinetechITSolutions/wabot-claude-plugins): WhatsApp Inbox by Wabot, WhatsApp Campaigns by Wabot and WhatsApp AI Agent by Wabot. They use the same connector, so adding them alongside this plugin gives Claude one set of Wabot tools.
 
 ## Data handling and privacy
 
 - The plugin contains no code that runs on your machine. It declares one remote MCP server, `https://api.wabot.shop/mcp`, operated by Pinetech IT Solutions, and eight skills (plain Markdown).
-- Claude sends tool calls to that server: the arguments you ask for (phone numbers, template names, message text) and the OAuth token for your Wabot workspace. The server answers with data from your own Wabot account. Nothing is sent to any other destination.
+- Claude sends tool calls to that server: the arguments you ask for (phone numbers, template names, message text) together with the access you approved for your Wabot workspace. The server answers with data from your own Wabot account. Nothing is sent to any other destination.
 - Wabot stores messages, contacts and templates as part of your account, as described in the [Wabot privacy policy](https://wabot.shop/privacy-policy-2/). WhatsApp delivery is performed by Meta's WhatsApp Cloud API.
 - Wabot keeps an audit log of tool calls (tool name, account, time) for security. It does not store your Claude conversation.
 - Terms: [https://wabot.shop/terms-conditions/](https://wabot.shop/terms-conditions/).
 
 ## Privacy Policy
 
-This plugin is governed by the Wabot privacy policy at [https://wabot.shop/privacy-policy-2/](https://wabot.shop/privacy-policy-2/). Data collected: the tool arguments you ask Claude to send and the results returned from your Wabot account. Usage and storage: processed by the Wabot API to perform the requested action; messages, contacts and templates are stored in your Wabot account. Third-party sharing: WhatsApp messages are delivered through Meta's WhatsApp Cloud API; no other third parties receive data. Retention: as set by your Wabot account and plan; OAuth tokens expire after one hour and refresh tokens after 60 days or when you disconnect. Contact: hello@wabot.shop.
+This plugin is governed by the Wabot privacy policy at [https://wabot.shop/privacy-policy-2/](https://wabot.shop/privacy-policy-2/). Data collected: the tool arguments you ask Claude to send and the results returned from your Wabot account. Usage and storage: processed by the Wabot API to perform the requested action; messages, contacts and templates are stored in your Wabot account. Third-party sharing: WhatsApp messages are delivered through Meta's WhatsApp Cloud API; no other third parties receive data. Retention: as set by your Wabot account and plan; Claude's access to your workspace lasts one hour at a time and is renewed for up to 60 days, or until you disconnect. Contact: hello@wabot.shop.
 
 ## Support
 

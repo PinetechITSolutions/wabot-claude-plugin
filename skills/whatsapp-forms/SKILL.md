@@ -9,7 +9,7 @@ A WhatsApp Flow is a form the customer fills in without leaving WhatsApp. In Wab
 
 ## 1. Design it with the user
 
-Agree the fields first: what to ask, which are required, and the choices for any dropdown. Keep it short; every extra field loses people. Do not ask for sensitive data such as card numbers, passwords or ID documents.
+Agree the fields first: what to ask, which are required, and the choices for any dropdown. Keep it short; every extra field loses people. Do not ask for sensitive data such as card numbers, sign-in details or ID documents.
 
 ## 2. Create a draft
 
