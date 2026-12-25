@@ -40,4 +40,4 @@ Suggest one, based on `next_step` and what the user wants:
 
 ## If a tool says permission is missing
 
-An answer with `required_grant` means the connection to Wabot lacks that permission. Suggest the user reconnect Wabot in Claude; if it still fails, Wabot support (hello@wabot.shop) can check the account. The agency client tools work only when the user signed in to Wabot through Claude.
+An answer with `required_grant` means the connection to Wabot lacks that permission. Suggest the user reconnect Wabot in Claude; if it still fails, Wabot support can check the account. The user reaches support from **Help** in the Wabot menu, and the contact details are also in this plugin's README. The agency client tools work only when the user signed in to Wabot through Claude.

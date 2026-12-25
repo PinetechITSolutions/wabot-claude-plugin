@@ -25,13 +25,9 @@ Before importing, check the list with the user: every phone needs a country code
 Tags are how Wabot groups contacts, and how campaigns choose their audience.
 
 - `tag_contacts` with `contact_ids` or `phones` tags specific people.
-- `tag_contacts` with `match` tags everyone who fits the same filters `search_contacts` takes, up to 20,000 in one call:
+- `tag_contacts` with `match` tags everyone who fits the same filters `search_contacts` takes, up to 20,000 in one call. For example, the tag `uae-customers` with `country_code` 971 in `match` tags every contact with a UAE number.
 
-```
-tag_contacts { "tag": "uae-customers", "match": { "country_code": "971" } }
-```
-
-The tag is created if it is new. Check `list_tags` first and reuse an existing tag where one fits. Count the matches with `search_contacts` and tell the user the number before a bulk tag. `{"all": true}` tags every contact; confirm before using it.
+The tag is created if it is new. Check `list_tags` first and reuse an existing tag where one fits. Count the matches with `search_contacts` and tell the user the number before a bulk tag. `match` with `all` set to true tags every contact; confirm before using it.
 
 ## Care with personal data
 

@@ -30,6 +30,6 @@ Sending is irreversible. Show the user the recipient, the sending number, and th
 
 ## Common errors
 
-- `required_grant`: the connection to Wabot lacks that permission. Suggest the user reconnect Wabot in Claude; if it still fails, Wabot support (hello@wabot.shop) can check the account.
+- `required_grant`: the connection to Wabot lacks that permission. Suggest the user reconnect Wabot in Claude; if it still fails, Wabot support can check the account. The user reaches support from **Help** in the Wabot menu, and the contact details are also in this plugin's README.
 - Template `PENDING` or `REJECTED`: it cannot be sent. Offer another approved template or see the `whatsapp-templates` skill.
 - Window closed: switch to a template.
