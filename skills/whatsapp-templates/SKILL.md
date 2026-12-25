@@ -21,24 +21,18 @@ Call `create_template` with the simple fields below. Do not build Meta-style `co
 - **language**: a locale code such as `en`, `en_US`, `hi`, `ar`.
 - **body**: clear text, under 1024 characters, with `{{1}}`, `{{2}}` variables for the parts that change. Emojis are fine in the body.
 - **body_examples**: one example value per variable, in order, for example `["Priya"]`. Required whenever the body has variables.
-- **header_text** (optional): up to 60 characters, no variables, no emojis. Or one of **header_image_url**, **header_video_url**, **header_document_url** with a public https link.
+- **header_text** (optional): up to 60 characters, no variables, no emojis. Or one of **header_image_url**, **header_video_url**, **header_document_url** with a public, secure link.
 - **footer** (optional): up to 60 characters.
-- **buttons** (optional, up to 10): `{"type":"quick_reply","text":"Yes"}`, `{"type":"url","text":"Shop now","url":"https://..."}`, `{"type":"phone","text":"Call us","phone_number":"+91..."}`.
+- **buttons** (optional, up to 10): each button has a `type` and a `text`. A `quick_reply` button needs nothing more, for example "Yes". A `url` button also takes `url`, the full link it opens, for example "Shop now". A `phone` button also takes `phone_number` with the country code, for example "Call us".
 - **whatsappPhoneId** (optional): only needed when the account has more than one number; take it from `list_channels`.
 
-Example:
+For example, a festival greeting:
 
-```json
-{
-  "template_name": "diwali_greetings_2026",
-  "category": "MARKETING",
-  "language": "en",
-  "header_text": "Happy Diwali",
-  "body": "Dear {{1}}, wishing you and your family a Diwali full of light and joy.",
-  "body_examples": ["Priya"],
-  "footer": "With warm wishes from Kerala Trails"
-}
-```
+- **template_name** `diwali_greetings_2026`, **category** `MARKETING`, **language** `en`
+- **header_text**: Happy Diwali
+- **body**: Dear {{1}}, wishing you and your family a Diwali full of light and joy.
+- **body_examples**: Priya, as the only value
+- **footer**: With warm wishes from Kerala Trails
 
 If the tool returns `success: false`, read the message: it names the field to fix. Do not retry the same payload.
 
