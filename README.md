@@ -20,7 +20,7 @@ Wabot is a WhatsApp Business Platform tool by Pinetech IT Solutions. It is an in
 | Team | `get_team_performance`, `get_team_waiting_report` |
 | Agency clients | `list_clients`, `add_client`, `send_client_connect_link`, `list_client_campaigns` |
 
-Read-only tools run without a confirmation. Tools that send messages or change data are marked as write tools, and the skills tell Claude to show you the recipient and the exact text before any send. A sent WhatsApp message cannot be unsent.
+Read-only tools run without a confirmation. Tools that send messages or change data are marked as write tools so that Claude can ask for your confirmation, and the skills tell Claude to show you the recipient and the exact text and get your yes before any send. A sent WhatsApp message cannot be unsent.
 
 ## Skills
 
@@ -37,7 +37,7 @@ Read-only tools run without a confirmation. Tools that send messages or change d
 
 ## What the Wabot connector can do in your name
 
-This plugin uses the Wabot connector, and the connector gives Claude every Wabot tool, not only the ones this plugin's skills use. In plain words, Claude can:
+This plugin uses the Wabot connector, and the connector gives Claude every Wabot tool, not only the ones this plugin's skills use. In plain words, when you ask, Claude can:
 
 - **Send**: send WhatsApp template messages, free-text replies and WhatsApp Flow forms to your customers, and launch or schedule campaigns that send a template to many contacts. Sent messages cannot be unsent, and Meta may charge your account for them.
 - **Publish**: create and update message templates, which are submitted to Meta for review, and create and publish WhatsApp Flows.
@@ -46,7 +46,7 @@ This plugin uses the Wabot connector, and the connector gives Claude every Wabot
 - **Change access**: for agency logins, add a client account and create a connect link that lets a client connect their own WhatsApp number; switch the session between the workspaces your login may use. It cannot add team members, change sign-in details or change permissions.
 - **Pay**: nothing. Claude cannot make payments, add wallet credit or change your plan. It can only give you a link to the Wabot billing page.
 
-Reading tools (contacts, conversations, templates, campaign results, team reports) run without a confirmation. Tools that send messages or change your Wabot data are marked as write tools. Claude may run them without asking you each time, so check the recipient and the text Claude shows you before a send. The Wabot documentation explains how to have Claude ask first.
+Reading tools (contacts, conversations, templates, campaign results, team reports) run without a confirmation. Tools that send messages or change your Wabot data are marked as write tools so that Claude can ask for your confirmation first.
 
 ## Add it to Claude
 
